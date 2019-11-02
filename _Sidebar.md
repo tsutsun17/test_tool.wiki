@@ -10,5 +10,15 @@
 
 <details>
 <summary>プロコンのためのアルゴリズムとデータ構造</summary>
-* [動的計画法]()
+<div>
+
+- <details><summary>DP</summary>
+  <div>
+
+   - [連鎖行列問題]()
+
+  </div>
+  </details>
+
+</div>
 </details>
