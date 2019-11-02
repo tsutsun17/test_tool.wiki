@@ -10,5 +10,5 @@
 
 <details>
 <summary>プロコンのためのアルゴリズムとデータ構造</summary>
-
+* [動的計画法]()
 </details>
