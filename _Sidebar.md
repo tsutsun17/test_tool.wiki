@@ -14,7 +14,7 @@
 
 <br>
 
-  
+- [決め打ち二分探索](https://github.com/Tatsuemon/test_tool/wiki/%E6%B1%BA%E3%82%81%E6%89%93%E3%81%A1%E4%BA%8C%E5%88%86%E6%8E%A2%E7%B4%A2)
 
 &nbsp;[DP]
 
