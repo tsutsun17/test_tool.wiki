@@ -7,7 +7,7 @@ c++の初期コード
 using namespace std;
 typedef long long ll;
 const int inf = INT_MAX;
-const ll INF = 1LL >> 60;
+const ll INF = 1LL << 60;
 const ll mod = 1e9+7;
 
 int main(){
